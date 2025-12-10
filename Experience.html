@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience</title>
+    <script src="https://kit.fontawesome.com/285a4f9801.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right,rgb(255,255,255),rgb(230, 167, 101)) 
+        }
+        .nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    padding: 15px 20px;
+    height: 10vh;
+    position: sticky;
+}
+        .menu li a{
+    transition: 0.3s;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    padding: 15px;
+    color: black;
+    width: 6px;
+}
+
+
+.menu li{
+
+    display: inline-block;
+    margin: 15px;
+    list-style: none;
+    position: relative;
+
+} 
+
+
+
+
+.nav ul li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: rgb(78, 41, 1);
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+     
+}
+.nav ul li:hover::after{
+    width: 100%;
+}
+
+        .exp-container {
+            width: 80%;
+            margin: auto;
+            padding: 50px 0;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 36px;
+            color: #222;
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-size: 26px;
+            color: #111;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        /* Card Style */
+        .card {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            transition: 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        .card h3 {
+            font-size: 20px;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .card span {
+            font-size: 14px;
+            color: #777;
+        }
+
+        .card p {
+            color: #555;
+            line-height: 1.5;
+            margin-top: 10px;
+        }
+
+        ul {
+            padding-left: 20px;
+            line-height: 1.6;
+        }
+     /* =============================
+   📱 Tablet & Mobile (Below 768px)
+============================= */
+@media screen and (max-width: 768px) {
+
+    /* NAVBAR */
+    .nav {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        padding: 15px 0;
+        gap: 10px;
+    }
+
+    .menu ul {
+        padding: 0;
+        margin: 0;
+        text-align: center;
+    }
+
+    .menu li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .menu li a {
+        font-size: 18px;
+        padding: 8px 0;
+        display: block;
+    }
+
+    /* EXPERIENCE CONTAINER */
+    .exp-container {
+        width: 95%;
+        padding: 20px 10px;
+    }
+
+    h1 {
+        font-size: 30px;
+        margin-bottom: 30px;
+    }
+
+    .section-title {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    /* CARDS */
+    .card {
+        padding: 15px;
+        margin-bottom: 20px;
+    }
+
+    .card h3 {
+        font-size: 18px;
+    }
+
+    .card span {
+        font-size: 13px;
+    }
+
+    .card p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    ul {
+        padding-left: 20px;
+        font-size: 15px;
+    }
+
+    /* FOOTER */
+    .footer {
+        text-align: center !important;
+        padding: 20px 0 !important;
+    }
+
+    .iconss {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .iconss p {
+        font-size: 22px !important;
+        padding: 8px !important;
+    }
+
+    .footer p {
+        font-size: 16px !important;
+    }
+}
+
+
+     
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="logo">
+            <h3>Hema</h3>
+        </div>
+        <div class="menu">
+             <ul >
+                <li><a href="index.html">Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Skills.html">Skills</a></li>
+                <li><a href="Experience.html">Experience</a></li>
+                <li ><a href="Contact Us.html">Contact Us</a></li>
+
+            </ul>
+        </div>
+        
+    </div>
+
+    <div class="exp-container">
+
+        <h1>Experience</h1>
+
+        <!-- Training / Internship Experience -->
+        <h2 class="section-title">Training & Internship Experience</h2>
+
+        <div class="card">
+            <h3>Full stack Development Intern — Health&Glow  Company</h3>
+            <p>
+               Developed a SKU-level monthly demand forecastng model usingLightGBM and historiacl sales data to predict January 2025 damand.Engineered time series features like lag,rolling average,
+               and campaign flags, and  build a hybrid forecast combining ML and recent trends for accurate inventory planning.
+            </p>
+            <ul>
+                 <li>Built classification and regression models</li>
+                <li>Worked with NumPy, Pandas, Scikit-Learn</li>
+                <li>Completed mini projects during training</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Java Full Stack Developer Training — Green Technology Institute</h3>
+            <p>
+                Completed an intensive Java Full Stack Developer training program,covering both front-end and back-end development.Gained proficiency in Java Programming and front-end-technologies like HTML,CSS,JavaScript,React Js.  
+            </p>
+            <ul>
+                <li>Developed responsive landing pages</li>
+                <li>Debugged and optimized existing components</li>
+                <li>Collaborated in UI/UX</li>
+            </ul>
+        </div>
+
+        <!-- Projects Section -->
+        <h2 class="section-title">Projects</h2>
+
+        <div class="card">
+            <h3>Website layout Planogram Tool</h3>
+            <span>Python | lightGBM | prophet |</span>
+            <p>
+           Created a layout mapping interface for visual merchandising using HTML,CSS, and SQL server.Enhanced product placement using SKU-level mapping.
+            </p>
+            <ul>
+                <li>Built ARIMA, Prophet, and LightGBM models</li>
+                <li>Handled data preprocessing and feature engineering</li>
+                <li>Achieved high accuracy for next-month demand prediction</li>
+            </ul>
+           
+        </div>
+
+        <div class="card">
+            <h3>Pet store Website</h3>
+            <span>HTML | CSS | JavaScript</span>
+            <p>
+            Built a responsive online pet store with HTML,CSS,and JavaScript using Visual Studio code .Focused on layout,styling and user interaction.
+            </p>
+           
+        </div>
+
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <span>HTML | CSS | JavaScript</span>
+            <p>
+                Designed a personal portfolio website showcasing skills, projects, and contact details 
+                using a clean UI and fully responsive design.
+            </p>
+            <ul>
+                <li>Modern responsive design</li>
+                <li>Smooth navigation menu</li>
+                <li>Clean and structured code</li>
+            </ul>
+        </div>
+
+    </div>
+
+    
+    <div class="footer" style="background-color: black; padding: 15px; ">
+            <div class="iconss" style="display: flex; align-items: center; justify-content: center; gap: 15px; padding: 6px; margin-bottom: 5px;">
+                <p style="color:whitesmoke; border: 2px solid whitesmoke;font-size: 25px; border-radius: 50%; background-color: black;padding: 10px;"><i class="fa-brands fa-github"></i></p>
+                <p style="color:whitesmoke; border: 2px solid whitesmoke;font-size: 25px; border-radius: 50%; background-color: black;padding: 10px;"><i class="fa-brands fa-whatsapp"></i></p>
+                <p style="color:whitesmoke; border: 2px solid whitesmoke;font-size: 25px; border-radius: 50%; background-color: black;padding: 10px;"><i class="fa-brands fa-linkedin-in"></i></p>
+                <p style="color:whitesmoke; border: 2px solid whitesmoke;font-size: 25px; border-radius: 50%; background-color: black;padding: 10px;"><i class="fa-brands fa-facebook-f"></i></p>
+            </div>
+            <div>
+                <p style="color: rgb(141, 153, 153); text-align: center; font-family:Arial, Helvetica, sans-serif;font-size: 18px;margin-top: 15spx;">hema493183@gmail.com</p>
+            </div>
+        </div>
+
+</body>
+</html>
+
+    
+</body>
+</html>

@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <script src="https://kit.fontawesome.com/285a4f9801.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right,rgb(255,255,255),rgb(230, 167, 101)) 
+      }
+      .nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    padding: 15px 20px;
+    height: 10vh;
+    position: sticky;
+}
+      .menu li a{
+    transition: 0.3s;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    padding: 15px;
+    color: black;
+    width: 6px;
+}
+
+
+.menu li{
+
+    display: inline-block;
+    margin: 15px;
+    list-style: none;
+    position: relative;
+
+} 
+
+
+
+
+.nav ul li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: rgb(78, 41, 1);
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+     
+}
+.nav ul li:hover::after{
+    width: 100%;
+}
+
+        .contact-container {
+            width: 80%;
+            margin: auto;
+            padding: 50px 0;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 36px;
+            color: #222;
+            margin-bottom: 40px;
+        }
+
+        .contact-content {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            flex: 1;
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .contact-form label {
+            font-size: 16px;
+            color: #444;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0 20px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .contact-form button {
+            background: #333;
+            color: #fff;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background: #000;
+        }
+
+        /* Contact Info Box */
+        .contact-info {
+            flex: 1;
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .contact-info h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .info-item {
+            margin-bottom: 20px;
+        }
+
+        .info-item h3 {
+            margin: 0;
+            color: #333;
+        }
+
+        .info-item p {
+            margin: 5px 0;
+            color: #555;
+        }
+
+        /* Social Icons */
+        .social-icons a {
+            margin-right: 15px;
+            font-size: 22px;
+            color: #333;
+            text-decoration: none;
+        }
+
+        .social-icons a:hover {
+            color: #000;
+        }
+
+       /* ============================
+   📱 Responsive for Tablets & Mobile
+   (Below 768px)
+============================ */
+@media screen and (max-width: 768px) {
+
+    /* NAVBAR */
+    .nav {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        padding: 0;
+        text-align: center;
+    }
+
+    .menu li {
+        margin: 10px 0;
+        display: block;
+    }
+
+    .menu li a {
+        font-size: 17px;
+        padding: 8px;
+    }
+
+    /* CONTACT MAIN CONTAINER */
+    .contact-container {
+        width: 90%;
+        padding: 20px 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    /* CONTACT CONTENT */
+    .contact-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* CONTACT FORM */
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 14px;
+    }
+
+    .contact-form button {
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    /* CONTACT INFO BOX */
+    .contact-info {
+        width: 100%;
+    }
+
+    .contact-info h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .info-item h3 {
+        font-size: 18px;
+    }
+
+    .social-icons {
+        text-align: center;
+    }
+
+    .social-icons a {
+        font-size: 24px;
+        margin: 0 10px;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 20px 10px !important;
+        text-align: center;
+    }
+
+    .footer .iconss p {
+        font-size: 20px !important;
+        padding: 8px !important;
+    }
+
+    .footer p {
+        font-size: 14px !important;
+    }
+}
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <div class="logo">
+            <h3>Hema</h3>
+        </div>
+        <div class="menu">
+             <ul >
+                <li><a href="index.html">Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Skills.html">Skills</a></li>
+                <li><a href="Experience.html">Experience</a></li>
+                <li ><a href="Contact Us.html">Contact Us</a></li>
+
+            </ul>
+        </div>
+        
+    </div>
+
+    <div class="contact-container">
+
+        <h1>Contact Me</h1>
+
+        <div class="contact-content">
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <form>
+                    <label>Your Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+
+                    <label>Your Email</label>
+                    <input type="email" placeholder="Enter your email" required>
+
+                    <label>Your Message</label>
+                    <textarea rows="6" placeholder="Write your message..." required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+
+                <div class="info-item">
+                    <h3>Email</h3>
+                    <p>hema493183@gmail.com</p>
+                </div>
+
+                <div class="info-item">
+                    <h3>Phone</h3>
+                    <p>+91 8247547686</p>
+                </div>
+
+                <div class="info-item">
+                    <h3>Location</h3>
+                    <p>Andharapradesh, India</p>
+                </div>
+
+                <div class="info-item">
+                    <h3>Social Media</h3>
+
+                    <div class="social-icons">
+                        <a href="#" title="Instagram">&#x1F47E;</a>
+                        <a href="#" title="LinkedIn">&#x1F465;</a>
+                        <a href="#" title="GitHub">&#x1F4BB;</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer" style="background-color: black; padding: 15px; ">
+            <div class="iconss" style="display: flex; align-items: center; justify-content: center; gap: 15px; padding: 6px; margin-bottom: 5px;">
+                <p style="color:whitesmoke; border: 2px solid whitesmoke;font-size: 25px; border-radius: 50%; background-color: black;padding: 10px;"><i class="fa-brands fa-github"></i></p>
+                <p style="color:whitesmoke; border: 2px solid whitesmoke;font-size: 25px; border-radius: 50%; background-color: black;padding: 10px;"><i class="fa-brands fa-whatsapp"></i></p>
+                <p style="color:whitesmoke; border: 2px solid whitesmoke;font-size: 25px; border-radius: 50%; background-color: black;padding: 10px;"><i class="fa-brands fa-linkedin-in"></i></p>
+                <p style="color:whitesmoke; border: 2px solid whitesmoke;font-size: 25px; border-radius: 50%; background-color: black;padding: 10px;"><i class="fa-brands fa-facebook-f"></i></p>
+            </div>
+            <div>
+                <p style="color: rgb(141, 153, 153); text-align: center; font-family:Arial, Helvetica, sans-serif;font-size: 18px;margin-top: 15spx;">hema493183@gmail.com</p>
+            </div>
+        </div>
+
+
+
+</body>
+</html>
+
+    
+</body>
+</html>
